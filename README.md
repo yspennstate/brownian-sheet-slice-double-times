@@ -1,5 +1,7 @@
 # Double times on slices of the Brownian sheet in dimensions four and five
 
+Zenodo: [doi:10.5281/zenodo.24188603](https://doi.org/10.5281/zenodo.24188603) (all versions).
+
 Yitzchak Shmalo
 
 Let B be a d-dimensional Brownian sheet. For s > 0 the slice t -> B(s, t) is a multiple of Brownian
