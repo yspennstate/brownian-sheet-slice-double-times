@@ -19,7 +19,7 @@ takes a union over a grid of slices whose cost is absorbed by the choice of the 
 
 ## Contents
 
-- `paper/main.tex`, `paper/main.pdf`: the paper.
+- `paper/main.tex`, [`paper/main.pdf`](paper/main.pdf) ([Zenodo version](https://doi.org/10.5281/zenodo.24233317)): the paper.
 - `code/check_lemmas.py`: numerical checks of the conditional variance bound (Lemma 2.1) on random
   configurations with repeated endpoints, and of the lattice sum (Lemma 3.1). Requires Python 3 and NumPy.
   Run `python code/check_lemmas.py` from the repository root.
